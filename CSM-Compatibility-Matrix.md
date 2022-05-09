@@ -7,4 +7,4 @@ Use this table to determine the version of the `cray-product-catalog-update` ima
 | 0.9.x       | 0.0.9                                     |
 | 1.0.x       | 1.0.17                                    |
 | 1.2.x       | 1.3.1                                     |
-| > 1.2.x     | 1.5.5                                     |
+| > 1.2.x     | 1.6.0                                     |
